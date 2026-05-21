@@ -1,0 +1,6 @@
+{
+  "name": "왕크왕귀 쥴지씨의 하루",
+  "description": "힐링 팡팡 쥴지씨 보며 힐링하세요 - 귀엽고 사랑스러운 거대 고양이 쥴지씨의 하루를 함께하며 마음의 평안을 찾는 인터랙티브 힐링 고양이 시뮬레이션 앱입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
